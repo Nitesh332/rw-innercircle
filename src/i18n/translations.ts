@@ -1144,3 +1144,20 @@ export const T: Record<string, Dict> = {
     "card_hint": "移动光标可倾斜名片。翻转后可在 3D K线模拟器中体验买入/卖出。"
   }
 };
+
+// Added after generation: heading for the latest-videos grid.
+const LATEST: Dict = {
+  en: "Latest videos",
+  hi: "नवीनतम वीडियो",
+  mr: "नवीन व्हिडिओ",
+  bn: "সাম্প্রতিক ভিডিও",
+  ta: "சமீபத்திய வீடியோக்கள்",
+  te: "తాజా వీడియోలు",
+  gu: "તાજેતરના વીડિયો",
+  es: "Videos recientes",
+  fr: "Vidéos récentes",
+  pt: "Vídeos recentes",
+  ar: "أحدث الفيديوهات",
+  zh: "最新视频",
+};
+for (const lang in LATEST) T[lang].yt_latest = LATEST[lang];

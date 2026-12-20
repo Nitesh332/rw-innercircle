@@ -3,8 +3,10 @@
 import { useEffect, useState } from "react";
 import BusinessCard from "./BusinessCard";
 import HeroChart from "./HeroChart";
+import LatestVideos from "./LatestVideos";
 import Pillars from "./Pillars";
 import { GREET, LANGS, NON_LATIN, useLang, useTheme } from "@/i18n";
+import type { Video } from "@/lib/youtube";
 
 const YOUTUBE = "https://youtube.com/@rw_innercircle";
 const EMAIL = "ritikw599@gmail.com";
@@ -67,7 +69,7 @@ function CopyButton({ text, t }: { text: string; t: (key: string) => string }) {
   );
 }
 
-export default function Site() {
+export default function Site({ videos }: { videos: Video[] }) {
   const { lang, setLang, t } = useLang();
   const [theme, setTheme] = useTheme();
 
@@ -275,6 +277,7 @@ export default function Site() {
                 {t("cta_yt")}
               </a>
             </div>
+            <LatestVideos videos={videos} lang={lang} title={t("yt_latest")} />
           </div>
         </section>
 
