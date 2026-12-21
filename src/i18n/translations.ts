@@ -1161,3 +1161,37 @@ const LATEST: Dict = {
   zh: "最新视频",
 };
 for (const lang in LATEST) T[lang].yt_latest = LATEST[lang];
+
+// Added after generation: carousel button labels (screen readers).
+const PREV: Dict = {
+  en: "Previous videos",
+  hi: "पिछले वीडियो",
+  mr: "मागील व्हिडिओ",
+  bn: "আগের ভিডিও",
+  ta: "முந்தைய வீடியோக்கள்",
+  te: "మునుపటి వీడియోలు",
+  gu: "પાછલા વીડિયો",
+  es: "Videos anteriores",
+  fr: "Vidéos précédentes",
+  pt: "Vídeos anteriores",
+  ar: "الفيديوهات السابقة",
+  zh: "上一组视频",
+};
+const NEXT: Dict = {
+  en: "Next videos",
+  hi: "अगले वीडियो",
+  mr: "पुढील व्हिडिओ",
+  bn: "পরের ভিডিও",
+  ta: "அடுத்த வீடியோக்கள்",
+  te: "తదుపరి వీడియోలు",
+  gu: "આગળના વીડિયો",
+  es: "Videos siguientes",
+  fr: "Vidéos suivantes",
+  pt: "Próximos vídeos",
+  ar: "الفيديوهات التالية",
+  zh: "下一组视频",
+};
+for (const lang in PREV) {
+  T[lang].yt_prev = PREV[lang];
+  T[lang].yt_next = NEXT[lang];
+}

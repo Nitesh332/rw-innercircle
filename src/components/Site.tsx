@@ -277,7 +277,13 @@ export default function Site({ videos }: { videos: Video[] }) {
                 {t("cta_yt")}
               </a>
             </div>
-            <LatestVideos videos={videos} lang={lang} title={t("yt_latest")} />
+            <LatestVideos
+              videos={videos}
+              lang={lang}
+              title={t("yt_latest")}
+              prevLabel={t("yt_prev")}
+              nextLabel={t("yt_next")}
+            />
           </div>
         </section>
 
