@@ -1,0 +1,32 @@
+// One place for the facts search engines, social previews and analytics need.
+
+/** Public address of the site. Set NEXT_PUBLIC_SITE_URL in Vercel once you add a custom domain. */
+export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || "https://rw-innercircle.vercel.app").replace(/\/$/, "");
+
+export const SITE_NAME = "RW_InnerCircle";
+export const TAGLINE = "The Market Beyond the Narrative";
+export const DESCRIPTION =
+  "RW_InnerCircle is an independent trading research initiative studying markets through time, price, liquidity and market structure. Live market execution, risk management and a 3D candlestick simulator, in 12 languages.";
+
+export const KEYWORDS = [
+  "RW_InnerCircle",
+  "trading research",
+  "market structure",
+  "liquidity",
+  "price action",
+  "buyside liquidity",
+  "sellside liquidity",
+  "risk management",
+  "live market execution",
+  "tape reading",
+  "trading education India",
+  "candlestick simulator",
+];
+
+export const YOUTUBE_URL = "https://www.youtube.com/@rw_innercircle";
+export const EMAIL = "ritikw599@gmail.com";
+
+/** Google Analytics 4 measurement ID (G-XXXXXXX). Analytics stays off until it is set. */
+export const GA_ID = process.env.NEXT_PUBLIC_GA_ID;
+/** The content value of Google Search Console's HTML-tag verification. */
+export const GOOGLE_VERIFICATION = process.env.GOOGLE_SITE_VERIFICATION;
