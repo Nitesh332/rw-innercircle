@@ -26,6 +26,13 @@ export const KEYWORDS = [
 export const YOUTUBE_URL = "https://www.youtube.com/@rw_innercircle";
 export const EMAIL = "ritikw599@gmail.com";
 
+/**
+ * Hosted payment page for the membership (Razorpay Payment Page, Stripe Payment Link, …).
+ * The "Pay online" button stays hidden until a valid https address is set.
+ */
+const paymentUrl = process.env.NEXT_PUBLIC_MEMBERSHIP_PAYMENT_URL?.trim();
+export const MEMBERSHIP_PAYMENT_URL = paymentUrl?.startsWith("https://") ? paymentUrl : undefined;
+
 /** Google Analytics 4 measurement ID (G-XXXXXXX). Analytics stays off until it is set. */
 export const GA_ID = process.env.NEXT_PUBLIC_GA_ID;
 /** The content value of Google Search Console's HTML-tag verification. */

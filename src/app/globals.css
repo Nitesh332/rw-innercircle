@@ -144,7 +144,7 @@ p {
 
 .site-nav {
   display: flex;
-  gap: 6px 24px;
+  gap: 6px 18px;
   margin-inline-start: auto;
   font-size: 15px;
 }
@@ -201,7 +201,7 @@ p {
   height: 18px;
 }
 
-@media (max-width: 900px) {
+@media (max-width: 1120px) {
   .site-nav {
     order: 3;
     width: 100%;
@@ -856,6 +856,90 @@ h2 {
   font-size: 14px;
   color: var(--accent);
   overflow-wrap: anywhere;
+}
+
+/* Membership plan */
+.plan {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+  border: 1px solid var(--accent);
+  border-radius: 16px;
+  background: var(--bg2);
+  overflow: hidden;
+  overflow-wrap: anywhere;
+}
+
+.plan ul {
+  list-style: none;
+  margin: 0;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.plan li {
+  position: relative;
+  padding-inline-start: 32px;
+}
+
+.plan li::before {
+  content: "✓";
+  position: absolute;
+  inset-inline-start: 0;
+  top: 0;
+  color: var(--up);
+}
+
+.plan h3 {
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.plan p {
+  color: var(--mute);
+  font-size: 16px;
+}
+
+.join {
+  padding: 40px;
+  border-inline-start: 1px solid var(--line);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 14px;
+}
+
+.join .btn {
+  text-align: center;
+}
+
+.join p {
+  font-size: 14px;
+}
+
+.fee {
+  font-family: var(--f-display), var(--f-in), serif;
+  font-size: 28px;
+  line-height: 1.25;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+@media (max-width: 900px) {
+  .plan {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .plan ul,
+  .join {
+    padding: 28px;
+  }
+
+  .join {
+    border-inline-start: 0;
+    border-top: 1px solid var(--line);
+  }
 }
 
 /* Latest YouTube uploads */

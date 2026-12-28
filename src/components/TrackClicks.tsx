@@ -4,7 +4,7 @@ import { sendGAEvent } from "@next/third-parties/google";
 import { track } from "@vercel/analytics";
 import { useEffect } from "react";
 
-// Reports clicks on the links that matter (YouTube, WhatsApp, email, videos)
+// Reports clicks on the links that matter (YouTube, WhatsApp, email, videos, membership)
 // to Google Analytics and Vercel Analytics, without touching each link.
 function classify(href: string): string | null {
   if (href.startsWith("mailto:")) return "email_click";
@@ -19,7 +19,7 @@ export default function TrackClicks({ ga }: { ga: boolean }) {
     const onClick = (e: MouseEvent) => {
       const a = (e.target as Element | null)?.closest?.("a[href]") as HTMLAnchorElement | null;
       if (!a) return;
-      const event = classify(a.href);
+      const event = a.dataset.track ?? classify(a.href);
       if (!event) return;
       const label = (a.closest(".vcard")?.querySelector("h3")?.textContent || a.textContent || "").trim().slice(0, 100);
       track(event, { label });

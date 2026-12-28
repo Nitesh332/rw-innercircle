@@ -6,17 +6,23 @@ import HeroChart from "./HeroChart";
 import LatestVideos from "./LatestVideos";
 import Pillars from "./Pillars";
 import { GREET, LANGS, NON_LATIN, useLang, useTheme } from "@/i18n";
+import { MEMBERSHIP_PAYMENT_URL } from "@/lib/site";
 import type { Video } from "@/lib/youtube";
 
 const YOUTUBE = "https://youtube.com/@rw_innercircle";
 const EMAIL = "ritikw599@gmail.com";
 const WHATSAPP = "+917045637079";
 
+const MEMBERSHIP_REQUEST = `https://wa.me/917045637079?text=${encodeURIComponent(
+  "Hi Ritik, I would like to join the RW_InnerCircle membership. Please share the fee and details.",
+)}`;
+
 const NAV = [
   ["#philosophy", "nav_phil"],
   ["#approach", "nav_app"],
   ["#pillars", "nav_pil"],
   ["#experience", "nav_learn"],
+  ["#membership", "nav_mem"],
   ["#channel", "nav_yt"],
   ["#contact", "nav_contact"],
 ];
@@ -31,6 +37,14 @@ const TILES = [
   ["l6_t", "l6_d"],
   ["l7_t", "l7_d"],
   ["l8_t", "l8_d"],
+];
+
+// What the membership includes; descriptions are shared with the tiles above.
+const BENEFITS = [
+  ["mem_b1", "l2_d"],
+  ["l3_t", "l3_d"],
+  ["l5_t", "l5_d"],
+  ["mem_b4", "l8_d"],
 ];
 
 const GREET_KEYS = Object.keys(GREET);
@@ -260,6 +274,44 @@ export default function Site({ videos }: { videos: Video[] }) {
             <div className="col">
               <p>{t("who_p1")}</p>
               <p>{t("who_p2")}</p>
+            </div>
+          </div>
+        </section>
+
+        <section id="membership">
+          <div className="wrap">
+            <div className="head">
+              <div className="eyebrow">{t("nav_mem")}</div>
+              <h2>{t("mem_h2")}</h2>
+              <p>{t("mem_p")}</p>
+            </div>
+            <div className="plan">
+              <ul>
+                {BENEFITS.map(([title, desc]) => (
+                  <li key={title}>
+                    <h3>{t(title)}</h3>
+                    <p>{t(desc)}</p>
+                  </li>
+                ))}
+              </ul>
+              <div className="join">
+                <div className="fee">{t("mem_price")}</div>
+                <a className="btn pri" href={MEMBERSHIP_REQUEST} target="_blank" rel="noopener noreferrer" data-track="membership_request_click">
+                  {t("mem_ask")}
+                </a>
+                {MEMBERSHIP_PAYMENT_URL && (
+                  <a
+                    className="btn"
+                    href={MEMBERSHIP_PAYMENT_URL}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    data-track="membership_pay_click"
+                  >
+                    {t("mem_pay")}
+                  </a>
+                )}
+                <p>{t("mem_note")}</p>
+              </div>
             </div>
           </div>
         </section>
