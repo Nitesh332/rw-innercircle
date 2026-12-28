@@ -101,7 +101,7 @@ export default function Site({ videos }: { videos: Video[] }) {
   return (
     <>
       <a className="promo" href="#membership" data-track="membership_banner_click">
-        <span>{t("mem_h2")}</span>
+        <span>{t("mem_open")}</span>
         <b>
           {t("mem_ask")} <i aria-hidden="true">→</i>
         </b>

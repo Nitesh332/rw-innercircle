@@ -4,6 +4,7 @@ export type Dict = Record<string, string>;
 
 export const T: Record<string, Dict> = {
   "en": {
+    "mem_open": "Membership now open",
     "nav_mem": "Membership",
     "mem_h2": "One membership. The whole process.",
     "mem_p": "A single plan that gives you access to how the operation prepares, observes, manages risk and reviews its own work.",
@@ -108,6 +109,7 @@ export const T: Record<string, Dict> = {
     "card_hint": "Tilt the card with your cursor. Flip it to trade a 3D candlestick simulator."
   },
   "hi": {
+    "mem_open": "सदस्यता अब खुली है",
     "nav_mem": "सदस्यता",
     "mem_h2": "एक सदस्यता। पूरी प्रक्रिया।",
     "mem_p": "एक ही प्लान, जिसमें आप देख सकते हैं कि हम कैसे तैयारी करते हैं, बाज़ार का अवलोकन करते हैं, जोखिम संभालते हैं और अपने काम की समीक्षा करते हैं।",
@@ -212,6 +214,7 @@ export const T: Record<string, Dict> = {
     "card_hint": "कार्ड झुकाने के लिए कर्सर घुमाएँ। पलटकर 3D कैंडलस्टिक सिमुलेटर में Buy/Sell खेलें।"
   },
   "mr": {
+    "mem_open": "सदस्यत्व आता खुले आहे",
     "nav_mem": "सदस्यत्व",
     "mem_h2": "एक सदस्यत्व. संपूर्ण प्रक्रिया.",
     "mem_p": "एकच प्लॅन, ज्यात आम्ही तयारी कशी करतो, बाजाराचे निरीक्षण कसे करतो, जोखीम कशी हाताळतो आणि आमच्या कामाचा आढावा कसा घेतो हे तुम्हाला पाहता येते.",
@@ -316,6 +319,7 @@ export const T: Record<string, Dict> = {
     "card_hint": "कार्ड तिरपे करण्यासाठी कर्सर फिरवा. उलटवून 3D कॅन्डलस्टिक सिम्युलेटरमध्ये Buy/Sell खेळा."
   },
   "bn": {
+    "mem_open": "সদস্যপদ এখন উন্মুক্ত",
     "nav_mem": "সদস্যপদ",
     "mem_h2": "একটি সদস্যপদ। সম্পূর্ণ প্রক্রিয়া।",
     "mem_p": "একটিই প্ল্যান, যেখানে আপনি দেখতে পাবেন আমরা কীভাবে প্রস্তুতি নিই, বাজার পর্যবেক্ষণ করি, ঝুঁকি সামলাই এবং নিজেদের কাজ পর্যালোচনা করি।",
@@ -420,6 +424,7 @@ export const T: Record<string, Dict> = {
     "card_hint": "কার্ড হেলাতে কার্সর ঘোরান। উল্টে 3D ক্যান্ডেলস্টিক সিমুলেটরে Buy/Sell খেলুন।"
   },
   "ta": {
+    "mem_open": "உறுப்பினர் சேர்க்கை தொடங்கியது",
     "nav_mem": "உறுப்பினர்",
     "mem_h2": "ஒரே உறுப்பினர் திட்டம். முழு செயல்முறை.",
     "mem_p": "நாங்கள் எப்படித் தயாராகிறோம், சந்தையைக் கவனிக்கிறோம், ஆபத்தை நிர்வகிக்கிறோம், எங்கள் பணியை மதிப்பாய்வு செய்கிறோம் என்பதை அறிய ஒரே திட்டம்.",
@@ -524,6 +529,7 @@ export const T: Record<string, Dict> = {
     "card_hint": "அட்டையைச் சாய்க்க கர்சரை நகர்த்துங்கள். திருப்பி 3D கேண்டில்ஸ்டிக் சிமுலேட்டரில் Buy/Sell விளையாடுங்கள்."
   },
   "te": {
+    "mem_open": "సభ్యత్వం ఇప్పుడు అందుబాటులో ఉంది",
     "nav_mem": "సభ్యత్వం",
     "mem_h2": "ఒకే సభ్యత్వం. పూర్తి ప్రక్రియ.",
     "mem_p": "మేము ఎలా సిద్ధమవుతామో, మార్కెట్‌ను ఎలా గమనిస్తామో, రిస్క్‌ను ఎలా నిర్వహిస్తామో, మా పనిని ఎలా సమీక్షిస్తామో తెలుసుకునేందుకు ఒకే ప్లాన్.",
@@ -628,6 +634,7 @@ export const T: Record<string, Dict> = {
     "card_hint": "కార్డ్‌ను వంచడానికి కర్సర్‌ను కదిలించండి. తిప్పి 3D క్యాండిల్‌స్టిక్ సిమ్యులేటర్‌లో Buy/Sell ఆడండి."
   },
   "gu": {
+    "mem_open": "સભ્યપદ હવે ખુલ્લું છે",
     "nav_mem": "સભ્યપદ",
     "mem_h2": "એક સભ્યપદ. સંપૂર્ણ પ્રક્રિયા.",
     "mem_p": "એક જ પ્લાન, જેમાં તમે જોઈ શકો છો કે અમે કેવી રીતે તૈયારી કરીએ છીએ, બજારનું અવલોકન કરીએ છીએ, જોખમ સંભાળીએ છીએ અને અમારા કામની સમીક્ષા કરીએ છીએ.",
@@ -732,6 +739,7 @@ export const T: Record<string, Dict> = {
     "card_hint": "કાર્ડ નમાવવા માટે કર્સર ફેરવો. ફેરવીને 3D કેન્ડલસ્ટિક સિમ્યુલેટરમાં Buy/Sell રમો."
   },
   "es": {
+    "mem_open": "Membresía ya disponible",
     "nav_mem": "Membresía",
     "mem_h2": "Una membresía. Todo el proceso.",
     "mem_p": "Un único plan para conocer cómo nos preparamos, observamos el mercado, gestionamos el riesgo y revisamos nuestro propio trabajo.",
@@ -836,6 +844,7 @@ export const T: Record<string, Dict> = {
     "card_hint": "Mueve el cursor para inclinar la tarjeta. Gírala y opera en un simulador 3D de velas."
   },
   "fr": {
+    "mem_open": "Les adhésions sont ouvertes",
     "nav_mem": "Adhésion",
     "mem_h2": "Une adhésion. Tout le processus.",
     "mem_p": "Une formule unique pour découvrir comment nous nous préparons, observons le marché, gérons le risque et évaluons notre propre travail.",
@@ -940,6 +949,7 @@ export const T: Record<string, Dict> = {
     "card_hint": "Survolez la carte pour l'incliner. Retournez-la pour jouer Buy/Sell sur un simulateur de bougies 3D."
   },
   "pt": {
+    "mem_open": "Assinaturas abertas",
     "nav_mem": "Assinatura",
     "mem_h2": "Uma assinatura. Todo o processo.",
     "mem_p": "Um único plano para conhecer como nos preparamos, observamos o mercado, gerimos o risco e revisamos o nosso próprio trabalho.",
@@ -1044,6 +1054,7 @@ export const T: Record<string, Dict> = {
     "card_hint": "Passe o cursor para inclinar o cartão. Vire-o e jogue Buy/Sell em um simulador 3D de candles."
   },
   "ar": {
+    "mem_open": "باب العضوية مفتوح الآن",
     "nav_mem": "العضوية",
     "mem_h2": "عضوية واحدة. العملية كاملة.",
     "mem_p": "خطة واحدة تتيح لك التعرف على كيفية استعدادنا ومراقبتنا للسوق وإدارتنا للمخاطر ومراجعتنا لعملنا.",
@@ -1148,6 +1159,7 @@ export const T: Record<string, Dict> = {
     "card_hint": "حرّك المؤشر لإمالة البطاقة. اقلبها والعب شراء/بيع على محاكي شموع ثلاثي الأبعاد."
   },
   "zh": {
+    "mem_open": "会员现已开放",
     "nav_mem": "会员",
     "mem_h2": "一种会员，完整流程。",
     "mem_p": "一个方案，让您了解我们如何准备、观察市场、管理风险并复盘自己的工作。",
