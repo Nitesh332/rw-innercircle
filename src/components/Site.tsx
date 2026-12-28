@@ -100,6 +100,12 @@ export default function Site({ videos }: { videos: Video[] }) {
 
   return (
     <>
+      <a className="promo" href="#membership" data-track="membership_banner_click">
+        <span>{t("mem_h2")}</span>
+        <b>
+          {t("mem_ask")} <i aria-hidden="true">→</i>
+        </b>
+      </a>
       <header className="site-header">
         <div className="wrap bar">
           <a className="brand" href="#top" aria-label="RW_InnerCircle">

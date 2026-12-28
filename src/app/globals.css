@@ -100,6 +100,40 @@ p {
   border-radius: 4px;
 }
 
+/* ---------- membership banner ---------- */
+.promo {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2px 16px;
+  padding: calc(9px + env(safe-area-inset-top, 0px)) 16px 9px;
+  background: var(--accent);
+  color: var(--on-accent);
+  font-size: 15px;
+  line-height: 1.5;
+  text-align: center;
+  text-decoration: none;
+}
+
+.promo b {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.promo i {
+  display: inline-block;
+  font-style: normal;
+}
+
+[dir="rtl"] .promo i {
+  transform: scaleX(-1);
+}
+
+.promo:focus-visible {
+  outline-color: var(--on-accent);
+  outline-offset: -4px;
+}
+
 /* ---------- header ---------- */
 .site-header {
   position: sticky;

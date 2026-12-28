@@ -43,5 +43,5 @@ Set these in **Vercel → Project → Settings → Environment Variables**, then
 
 Click events sent to Google Analytics and Vercel Analytics: `video_click`,
 `youtube_channel_click`, `whatsapp_click`, `email_click`,
-`membership_request_click`, `membership_pay_click` (`src/components/TrackClicks.tsx`).
+`membership_banner_click`, `membership_request_click`, `membership_pay_click` (`src/components/TrackClicks.tsx`).
 Vercel Analytics and Speed Insights need enabling once in the Vercel dashboard.
