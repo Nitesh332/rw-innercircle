@@ -96,7 +96,7 @@ function CopyButton({ text, t }: { text: string; t: (key: string) => string }) {
   );
 }
 
-export default function Site({ videos }: { videos: Video[] }) {
+export default function Site({ videos, stripe }: { videos: Video[]; stripe: boolean }) {
   const { lang, setLang, t } = useLang();
   const [theme, setTheme] = useTheme();
 
@@ -338,8 +338,17 @@ export default function Site({ videos }: { videos: Video[] }) {
                   </span>
                 )}
                 <a className="btn pri" href={MEMBERSHIP.joinUrl} target="_blank" rel="noopener noreferrer" data-track="membership_join_click">
-                  {t("mem_join")} <span aria-hidden="true">{lang === "ar" ? "←" : "→"}</span>
+                  {stripe ? t("mem_join_with").replace("{p}", "Whop") : t("mem_join")}{" "}
+                  <span aria-hidden="true">{lang === "ar" ? "←" : "→"}</span>
                 </a>
+                {stripe && (
+                  // A plain form, so it works before the page's scripts load.
+                  <form action="/api/checkout" method="post">
+                    <button type="submit" className="btn stripe" data-track="membership_stripe_click">
+                      {t("mem_join_with").replace("{p}", "Stripe")} <span aria-hidden="true">{lang === "ar" ? "←" : "→"}</span>
+                    </button>
+                  </form>
+                )}
                 <a className="ask" href={MEMBERSHIP_QUESTION} target="_blank" rel="noopener noreferrer" data-track="membership_question_click">
                   {t("mem_q")}
                 </a>

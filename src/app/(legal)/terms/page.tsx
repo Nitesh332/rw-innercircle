@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Fill } from "@/components/Fill";
 import { LEGAL, MEMBERSHIP } from "@/lib/site";
+import { STRIPE_READY } from "@/lib/stripe";
 
 export const metadata: Metadata = {
   title: "Terms",
@@ -55,9 +56,10 @@ export default function Terms() {
 
       <h2>Payment and refunds</h2>
       <p>
-        Payments are taken by Whop on its own checkout page, and Whop&rsquo;s terms also apply. You can cancel your
-        subscription in your Whop account or by contacting us. Our <Link href="/refund">refund and cancellation policy</Link>{" "}
-        explains when you can get your money back.
+        {STRIPE_READY
+          ? "Payments are taken on the checkout page of the provider you choose, Whop or Stripe, and that provider’s terms also apply. If you paid through Whop you can cancel in your Whop account; whichever you used, you can also cancel by contacting us."
+          : "Payments are taken by Whop on its own checkout page, and Whop’s terms also apply. You can cancel your subscription in your Whop account or by contacting us."}{" "}
+        Our <Link href="/refund">refund and cancellation policy</Link> explains when you can get your money back.
       </p>
 
       <h2>Fair use</h2>

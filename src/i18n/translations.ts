@@ -1277,7 +1277,7 @@ const MEM: Record<string, string[]> = {
     "Community discussion", "Work through them with other active traders.",
     "Everything above, one membership", "Regular price", "/ month", "{n}% off",
     "Join the InnerCircle", "Questions first? Ask on WhatsApp",
-    "Billed every 30 days through Whop until you cancel. Check the current price at checkout.",
+    "Billed every 30 days until you cancel. Check the current price at checkout.",
     "Trading carries a high risk of loss. Content is educational and is not financial advice. Past performance does not guarantee future results.",
   ],
   hi: [
@@ -1293,7 +1293,7 @@ const MEM: Record<string, string[]> = {
     "कम्युनिटी चर्चा", "दूसरे सक्रिय ट्रेडर्स के साथ उन पर काम करें।",
     "ऊपर दी गई हर सुविधा, एक सदस्यता में", "सामान्य कीमत", "/ महीना", "{n}% की छूट",
     "InnerCircle से जुड़ें", "पहले कोई सवाल? WhatsApp पर पूछें",
-    "रद्द करने तक हर 30 दिन में Whop के ज़रिए बिल किया जाता है। मौजूदा कीमत चेकआउट पर देखें।",
+    "रद्द करने तक हर 30 दिन में बिल किया जाता है। मौजूदा कीमत चेकआउट पर देखें।",
     "ट्रेडिंग में नुकसान का जोखिम बहुत अधिक है। यह सामग्री शैक्षिक है और वित्तीय सलाह नहीं है। पिछला प्रदर्शन भविष्य के परिणामों की गारंटी नहीं देता।",
   ],
   mr: [
@@ -1309,7 +1309,7 @@ const MEM: Record<string, string[]> = {
     "कम्युनिटी चर्चा", "इतर सक्रिय ट्रेडर्ससोबत त्यावर काम करा.",
     "वरील सर्व काही, एकाच सदस्यत्वात", "नियमित किंमत", "/ महिना", "{n}% सूट",
     "InnerCircle मध्ये सामील व्हा", "आधी काही प्रश्न? WhatsApp वर विचारा",
-    "रद्द करेपर्यंत दर 30 दिवसांनी Whop द्वारे बिल केले जाते. सध्याची किंमत चेकआउटवर तपासा.",
+    "रद्द करेपर्यंत दर 30 दिवसांनी बिल केले जाते. सध्याची किंमत चेकआउटवर तपासा.",
     "ट्रेडिंगमध्ये नुकसानीचा मोठा धोका असतो. हा मजकूर शैक्षणिक आहे, आर्थिक सल्ला नाही. मागील कामगिरी भविष्यातील निकालांची हमी देत नाही.",
   ],
   bn: [
@@ -1325,7 +1325,7 @@ const MEM: Record<string, string[]> = {
     "কমিউনিটি আলোচনা", "অন্যান্য সক্রিয় ট্রেডারদের সঙ্গে সেগুলো নিয়ে কাজ করুন।",
     "উপরের সবকিছু, একটি সদস্যপদে", "নিয়মিত দাম", "/ মাস", "{n}% ছাড়",
     "InnerCircle-এ যোগ দিন", "আগে প্রশ্ন আছে? WhatsApp-এ জিজ্ঞাসা করুন",
-    "বাতিল না করা পর্যন্ত প্রতি 30 দিনে Whop-এর মাধ্যমে বিল করা হয়। চেকআউটে বর্তমান দাম দেখে নিন।",
+    "বাতিল না করা পর্যন্ত প্রতি 30 দিনে বিল করা হয়। চেকআউটে বর্তমান দাম দেখে নিন।",
     "ট্রেডিংয়ে ক্ষতির ঝুঁকি অনেক বেশি। এই কনটেন্ট শিক্ষামূলক, আর্থিক পরামর্শ নয়। অতীতের পারফরম্যান্স ভবিষ্যতের ফলাফলের নিশ্চয়তা দেয় না।",
   ],
   ta: [
@@ -1341,7 +1341,7 @@ const MEM: Record<string, string[]> = {
     "சமூக விவாதம்", "மற்ற சுறுசுறுப்பான டிரேடர்களுடன் அவற்றைச் சரிசெய்யுங்கள்.",
     "மேலே உள்ள அனைத்தும், ஒரே உறுப்பினர் திட்டத்தில்", "வழக்கமான விலை", "/ மாதம்", "{n}% தள்ளுபடி",
     "InnerCircle-இல் சேருங்கள்", "முதலில் கேள்விகளா? WhatsApp-இல் கேளுங்கள்",
-    "நீங்கள் ரத்து செய்யும் வரை ஒவ்வொரு 30 நாட்களுக்கும் Whop மூலம் கட்டணம் வசூலிக்கப்படும். தற்போதைய விலையை செக்அவுட்டில் பாருங்கள்.",
+    "நீங்கள் ரத்து செய்யும் வரை ஒவ்வொரு 30 நாட்களுக்கும் கட்டணம் வசூலிக்கப்படும். தற்போதைய விலையை செக்அவுட்டில் பாருங்கள்.",
     "டிரேடிங்கில் இழப்பு ஏற்படும் அபாயம் அதிகம். இந்த உள்ளடக்கம் கல்வி நோக்கமுடையது, நிதி ஆலோசனை அல்ல. கடந்த கால செயல்திறன் எதிர்கால முடிவுகளுக்கு உத்தரவாதம் அல்ல.",
   ],
   te: [
@@ -1357,7 +1357,7 @@ const MEM: Record<string, string[]> = {
     "కమ్యూనిటీ చర్చ", "ఇతర యాక్టివ్ ట్రేడర్లతో కలిసి వాటిపై పని చేయండి.",
     "పైన ఉన్న ప్రతిదీ, ఒకే సభ్యత్వంలో", "సాధారణ ధర", "/ నెల", "{n}% తగ్గింపు",
     "InnerCircleలో చేరండి", "ముందుగా ప్రశ్నలు ఉన్నాయా? WhatsAppలో అడగండి",
-    "మీరు రద్దు చేసే వరకు ప్రతి 30 రోజులకు Whop ద్వారా బిల్ చేయబడుతుంది. ప్రస్తుత ధరను చెక్అవుట్‌లో చూడండి.",
+    "మీరు రద్దు చేసే వరకు ప్రతి 30 రోజులకు బిల్ చేయబడుతుంది. ప్రస్తుత ధరను చెక్అవుట్‌లో చూడండి.",
     "ట్రేడింగ్‌లో నష్టపోయే ప్రమాదం ఎక్కువ. ఈ కంటెంట్ విద్యా ప్రయోజనాల కోసం మాత్రమే, ఆర్థిక సలహా కాదు. గత పనితీరు భవిష్యత్ ఫలితాలకు హామీ కాదు.",
   ],
   gu: [
@@ -1373,7 +1373,7 @@ const MEM: Record<string, string[]> = {
     "કમ્યુનિટી ચર્ચા", "અન્ય સક્રિય ટ્રેડર્સ સાથે તેના પર કામ કરો.",
     "ઉપરનું બધું, એક જ સભ્યપદમાં", "સામાન્ય કિંમત", "/ મહિનો", "{n}% છૂટ",
     "InnerCircle સાથે જોડાઓ", "પહેલાં કોઈ પ્રશ્ન? WhatsApp પર પૂછો",
-    "તમે રદ ન કરો ત્યાં સુધી દર 30 દિવસે Whop દ્વારા બિલ કરવામાં આવે છે. હાલની કિંમત ચેકઆઉટ પર તપાસો.",
+    "તમે રદ ન કરો ત્યાં સુધી દર 30 દિવસે બિલ કરવામાં આવે છે. હાલની કિંમત ચેકઆઉટ પર તપાસો.",
     "ટ્રેડિંગમાં નુકસાનનું જોખમ ઘણું વધારે છે. આ સામગ્રી શૈક્ષણિક છે, નાણાકીય સલાહ નથી. ભૂતકાળનું પ્રદર્શન ભવિષ્યના પરિણામોની ખાતરી આપતું નથી.",
   ],
   es: [
@@ -1389,7 +1389,7 @@ const MEM: Record<string, string[]> = {
     "Debate en comunidad", "Trabájalos junto a otros traders activos.",
     "Todo lo anterior, en una sola membresía", "Precio habitual", "/ mes", "{n}% de descuento",
     "Únete al InnerCircle", "¿Tienes dudas? Pregunta por WhatsApp",
-    "Se cobra cada 30 días a través de Whop hasta que canceles. Consulta el precio actual al pagar.",
+    "Se cobra cada 30 días hasta que canceles. Consulta el precio actual al pagar.",
     "El trading conlleva un alto riesgo de pérdidas. El contenido es educativo y no constituye asesoramiento financiero. Los resultados pasados no garantizan resultados futuros.",
   ],
   fr: [
@@ -1405,7 +1405,7 @@ const MEM: Record<string, string[]> = {
     "Échanges en communauté", "Travaillez-les avec d’autres traders actifs.",
     "Tout ce qui précède, en une seule adhésion", "Prix habituel", "/ mois", "-{n} %",
     "Rejoindre l’InnerCircle", "Une question d’abord ? Posez-la sur WhatsApp",
-    "Facturé tous les 30 jours via Whop jusqu’à résiliation. Vérifiez le prix actuel au paiement.",
+    "Facturé tous les 30 jours jusqu’à résiliation. Vérifiez le prix actuel au paiement.",
     "Le trading comporte un risque élevé de perte. Le contenu est pédagogique et ne constitue pas un conseil financier. Les performances passées ne garantissent pas les résultats futurs.",
   ],
   pt: [
@@ -1421,7 +1421,7 @@ const MEM: Record<string, string[]> = {
     "Discussão em comunidade", "Trabalhe neles com outros traders ativos.",
     "Tudo acima, em uma única assinatura", "Preço normal", "/ mês", "{n}% de desconto",
     "Entre para o InnerCircle", "Tem dúvidas? Pergunte no WhatsApp",
-    "Cobrado a cada 30 dias pela Whop até você cancelar. Confira o preço atual no checkout.",
+    "Cobrado a cada 30 dias até você cancelar. Confira o preço atual no checkout.",
     "Operar nos mercados envolve alto risco de perda. O conteúdo é educacional e não é recomendação financeira. Resultados passados não garantem resultados futuros.",
   ],
   ar: [
@@ -1437,7 +1437,7 @@ const MEM: Record<string, string[]> = {
     "نقاشات المجتمع", "اعمل عليها مع متداولين نشطين آخرين.",
     "كل ما سبق في عضوية واحدة", "السعر المعتاد", "/ شهريًا", "خصم {n}%",
     "انضم إلى InnerCircle", "لديك أسئلة؟ اسأل عبر واتساب",
-    "يُحصَّل المبلغ كل 30 يومًا عبر Whop حتى تلغي الاشتراك. تحقّق من السعر الحالي عند الدفع.",
+    "يُحصَّل المبلغ كل 30 يومًا حتى تلغي الاشتراك. تحقّق من السعر الحالي عند الدفع.",
     "ينطوي التداول على مخاطر خسارة عالية. المحتوى تعليمي وليس نصيحة مالية. الأداء السابق لا يضمن النتائج المستقبلية.",
   ],
   zh: [
@@ -1453,7 +1453,7 @@ const MEM: Record<string, string[]> = {
     "社区讨论", "与其他活跃交易者一起改进。",
     "以上全部内容，一个会员计划", "原价", "/ 月", "优惠 {n}%",
     "加入 InnerCircle", "有疑问？先在 WhatsApp 上咨询",
-    "通过 Whop 每 30 天扣费一次，直至你取消。请在结账时确认当前价格。",
+    "每 30 天扣费一次，直至你取消。请在结账时确认当前价格。",
     "交易存在较高的亏损风险。本内容仅供学习，不构成投资建议。过往表现不代表未来结果。",
   ],
 };
@@ -1461,3 +1461,20 @@ for (const lang in MEM) {
   if (MEM[lang].length !== MEM_KEYS.length) throw new Error(`membership copy for ${lang} has ${MEM[lang].length} entries`);
   MEM_KEYS.forEach((key, i) => (T[lang][key] = MEM[lang][i]));
 }
+
+// Added after generation: "Join with Whop" / "Join with Stripe" when both checkouts are on.
+const JOIN_WITH: Dict = {
+  en: "Join with {p}",
+  hi: "{p} से जुड़ें",
+  mr: "{p} द्वारे सामील व्हा",
+  bn: "{p} দিয়ে যোগ দিন",
+  ta: "{p} மூலம் சேருங்கள்",
+  te: "{p} ద్వారా చేరండి",
+  gu: "{p} દ્વારા જોડાઓ",
+  es: "Únete con {p}",
+  fr: "Rejoindre avec {p}",
+  pt: "Entrar com {p}",
+  ar: "انضم عبر {p}",
+  zh: "通过 {p} 加入",
+};
+for (const lang in JOIN_WITH) T[lang].mem_join_with = JOIN_WITH[lang];

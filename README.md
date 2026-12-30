@@ -41,6 +41,8 @@ Set these in **Vercel → Project → Settings → Environment Variables**, then
 | `NEXT_PUBLIC_GA_ID` | Google Analytics 4 measurement ID (`G-…`). Analytics stays off until set. |
 | `GOOGLE_SITE_VERIFICATION` | The `content` value from Google Search Console's "HTML tag" verification. |
 | `NEXT_PUBLIC_MEMBERSHIP_PAYMENT_URL` | Optional. Overrides the Whop checkout link of the "Join" button (`https://…` only). Price and promo are in `MEMBERSHIP` in `src/lib/site.ts`. |
+| `STRIPE_SECRET_KEY` | Stripe secret key (`sk_…`). With `STRIPE_PRICE_ID`, turns on the "Join with Stripe" button. Server-only. |
+| `STRIPE_PRICE_ID` | The membership's recurring Stripe price (`price_…`). |
 | `NEXT_PUBLIC_SITE_URL` | Only if you move to a custom domain (default `https://rw-innercircle.vercel.app`). |
 
 Click events sent to Google Analytics and Vercel Analytics: `video_click`,

@@ -975,6 +975,26 @@ h2 {
   gap: 8px;
 }
 
+.join form {
+  display: flex;
+  flex-direction: column;
+}
+
+/* "Join with Stripe": an outlined twin of the gold Whop button. */
+.btn.stripe {
+  width: 100%;
+  font: inherit;
+  font-weight: 600;
+  color: var(--fg);
+  background: transparent;
+  cursor: pointer;
+}
+
+.btn.stripe:hover,
+.btn.stripe:focus-visible {
+  border-color: var(--accent);
+}
+
 .join p {
   font-size: 14px;
 }

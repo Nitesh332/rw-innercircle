@@ -17,13 +17,14 @@ function classify(href: string): string | null {
 export default function TrackClicks({ ga }: { ga: boolean }) {
   useEffect(() => {
     const onClick = (e: MouseEvent) => {
-      const a = (e.target as Element | null)?.closest?.("a[href]") as HTMLAnchorElement | null;
-      if (!a) return;
-      const event = a.dataset.track ?? classify(a.href);
+      const el = (e.target as Element | null)?.closest?.("a[href], [data-track]") as HTMLElement | null;
+      if (!el) return;
+      const href = el instanceof HTMLAnchorElement ? el.href : "";
+      const event = el.dataset.track ?? (href ? classify(href) : null);
       if (!event) return;
-      const label = (a.closest(".vcard")?.querySelector("h3")?.textContent || a.textContent || "").trim().slice(0, 100);
+      const label = (el.closest(".vcard")?.querySelector("h3")?.textContent || el.textContent || "").trim().slice(0, 100);
       track(event, { label });
-      if (ga) sendGAEvent("event", event, { link_url: a.href, link_text: label });
+      if (ga) sendGAEvent("event", event, { link_url: href, link_text: label });
     };
     document.addEventListener("click", onClick, { capture: true });
     return () => document.removeEventListener("click", onClick, { capture: true });
