@@ -40,7 +40,7 @@ Set these in **Vercel → Project → Settings → Environment Variables**, then
 | --- | --- |
 | `NEXT_PUBLIC_GA_ID` | Google Analytics 4 measurement ID (`G-…`). Analytics stays off until set. |
 | `GOOGLE_SITE_VERIFICATION` | The `content` value from Google Search Console's "HTML tag" verification. |
-| `NEXT_PUBLIC_MEMBERSHIP_PAYMENT_URL` | Hosted payment page (`https://…`) for the membership. The "Pay online" button stays hidden until set. |
+| `NEXT_PUBLIC_MEMBERSHIP_PAYMENT_URL` | Optional. Overrides the Whop checkout link of the "Join" button (`https://…` only). Price and promo are in `MEMBERSHIP` in `src/lib/site.ts`. |
 | `NEXT_PUBLIC_SITE_URL` | Only if you move to a custom domain (default `https://rw-innercircle.vercel.app`). |
 
 Click events sent to Google Analytics and Vercel Analytics: `video_click`,

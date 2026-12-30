@@ -7,15 +7,15 @@ import HeroChart from "./HeroChart";
 import LatestVideos from "./LatestVideos";
 import Pillars from "./Pillars";
 import { GREET, LANGS, NON_LATIN, useLang, useTheme } from "@/i18n";
-import { MEMBERSHIP_PAYMENT_URL } from "@/lib/site";
+import { MEMBERSHIP } from "@/lib/site";
 import type { Video } from "@/lib/youtube";
 
 const YOUTUBE = "https://youtube.com/@rw_innercircle";
 const EMAIL = "ritikw599@gmail.com";
 const WHATSAPP = "+917045637079";
 
-const MEMBERSHIP_REQUEST = `https://wa.me/917045637079?text=${encodeURIComponent(
-  "Hi Ritik, I would like to join the RW_InnerCircle membership. Please share the fee and details.",
+const MEMBERSHIP_QUESTION = `https://wa.me/917045637079?text=${encodeURIComponent(
+  "Hi Ritik, I have a question about the RW_InnerCircle Daytrading membership.",
 )}`;
 
 const NAV = [
@@ -40,13 +40,25 @@ const TILES = [
   ["l8_t", "l8_d"],
 ];
 
-// What the membership includes; descriptions are shared with the tiles above.
-const BENEFITS = [
-  ["mem_b1", "l2_d"],
-  ["l3_t", "l3_d"],
-  ["l5_t", "l5_d"],
-  ["mem_b4", "l8_d"],
+// What the membership includes, in groups: [group heading, feature keys].
+const FEATURES: [string, number[]][] = [
+  ["mem_g1", [1, 2]],
+  ["mem_g2", [3, 4]],
+  ["mem_g3", [5, 6, 7]],
 ];
+
+/** "$250" in the visitor's language; cents only when the amount has them. */
+function money(amount: number, lang: string) {
+  const cents = amount % 1 ? 2 : 0;
+  // Arabic formatting mixes "US$" with right-to-left text badly, so it shows "$250" like English.
+  const locale = lang === "zh" ? "zh-CN" : lang === "ar" ? "en-US" : lang;
+  return new Intl.NumberFormat(locale, {
+    style: "currency",
+    currency: MEMBERSHIP.currency,
+    minimumFractionDigits: cents,
+    maximumFractionDigits: cents,
+  }).format(amount);
+}
 
 const GREET_KEYS = Object.keys(GREET);
 
@@ -104,7 +116,7 @@ export default function Site({ videos }: { videos: Video[] }) {
       <a className="promo" href="#membership" data-track="membership_banner_click">
         <span>{t("mem_open")}</span>
         <b>
-          {t("mem_ask")} <i aria-hidden="true">→</i>
+          {t("mem_join")} <i aria-hidden="true">→</i>
         </b>
       </a>
       <header className="site-header">
@@ -293,31 +305,46 @@ export default function Site({ videos }: { videos: Video[] }) {
               <p>{t("mem_p")}</p>
             </div>
             <div className="plan">
-              <ul>
-                {BENEFITS.map(([title, desc]) => (
-                  <li key={title}>
-                    <h3>{t(title)}</h3>
-                    <p>{t(desc)}</p>
-                  </li>
+              <div className="feats">
+                {FEATURES.map(([group, items]) => (
+                  <div key={group}>
+                    <h3 className="grp">{t(group)}</h3>
+                    <ul>
+                      {items.map((n) => (
+                        <li key={n}>
+                          <h4>{t(`mem_f${n}`)}</h4>
+                          <p>{t(`mem_f${n}d`)}</p>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
                 ))}
-              </ul>
+              </div>
               <div className="join">
-                <div className="fee">{t("mem_price")}</div>
-                <a className="btn pri" href={MEMBERSHIP_REQUEST} target="_blank" rel="noopener noreferrer" data-track="membership_request_click">
-                  {t("mem_ask")}
-                </a>
-                {MEMBERSHIP_PAYMENT_URL && (
-                  <a
-                    className="btn"
-                    href={MEMBERSHIP_PAYMENT_URL}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    data-track="membership_pay_click"
-                  >
-                    {t("mem_pay")}
-                  </a>
+                <p className="all">{t("mem_all")}</p>
+                <div className="fee">
+                  {MEMBERSHIP.listPrice > MEMBERSHIP.price && (
+                    <s>
+                      <span className="sr-only">{t("mem_was")} </span>
+                      {money(MEMBERSHIP.listPrice, lang)}
+                    </s>
+                  )}
+                  <span className="now">{money(MEMBERSHIP.price, lang)}</span>
+                  <small>{t("mem_month")}</small>
+                </div>
+                {MEMBERSHIP.listPrice > MEMBERSHIP.price && (
+                  <span className="off">
+                    {t("mem_off").replace("{n}", String(Math.round((1 - MEMBERSHIP.price / MEMBERSHIP.listPrice) * 100)))}
+                  </span>
                 )}
-                <p>{t("mem_note")}</p>
+                <a className="btn pri" href={MEMBERSHIP.joinUrl} target="_blank" rel="noopener noreferrer" data-track="membership_join_click">
+                  {t("mem_join")} <span aria-hidden="true">{lang === "ar" ? "←" : "→"}</span>
+                </a>
+                <a className="ask" href={MEMBERSHIP_QUESTION} target="_blank" rel="noopener noreferrer" data-track="membership_question_click">
+                  {t("mem_q")}
+                </a>
+                <p>{t("mem_bill")}</p>
+                <p className="risk-note">{t("mem_note")}</p>
               </div>
             </div>
           </div>

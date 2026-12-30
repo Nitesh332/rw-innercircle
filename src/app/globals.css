@@ -899,17 +899,35 @@ h2 {
   border: 1px solid var(--accent);
   border-radius: 16px;
   background: var(--bg2);
-  overflow: hidden;
+  overflow: clip;
   overflow-wrap: anywhere;
+}
+
+.plan .feats {
+  padding: 40px;
+  border-inline-end: 1px solid var(--line);
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.plan .grp {
+  font-family: var(--f-mono), monospace;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 14px;
 }
 
 .plan ul {
   list-style: none;
   margin: 0;
-  padding: 40px;
+  padding: 0;
   display: flex;
   flex-direction: column;
-  gap: 24px;
+  gap: 16px;
 }
 
 .plan li {
@@ -925,9 +943,15 @@ h2 {
   color: var(--up);
 }
 
-.plan h3 {
-  font-size: 20px;
+.plan h4 {
+  margin: 0 0 4px;
+  font-size: 18px;
   font-weight: 500;
+  line-height: 1.35;
+}
+
+.plan li p {
+  margin: 0;
 }
 
 .plan p {
@@ -935,29 +959,91 @@ h2 {
   font-size: 16px;
 }
 
+/* The price stays in view while the feature list scrolls past. */
 .join {
   padding: 40px;
-  border-inline-start: 1px solid var(--line);
   display: flex;
   flex-direction: column;
-  justify-content: center;
   gap: 14px;
+  align-self: start;
+  position: sticky;
+  top: 88px;
 }
 
 .join .btn {
   text-align: center;
+  gap: 8px;
 }
 
 .join p {
   font-size: 14px;
 }
 
+.join .all {
+  font-size: 16px;
+  color: var(--fg);
+  font-weight: 600;
+}
+
 .fee {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  column-gap: 10px;
   font-family: var(--f-display), var(--f-in), serif;
-  font-size: 28px;
-  line-height: 1.25;
+  line-height: 1.1;
+}
+
+.fee s {
+  font-size: 20px;
+  color: var(--mute);
+  font-weight: 400;
+}
+
+.fee .now {
+  font-size: 48px;
   font-weight: 700;
+}
+
+.fee small {
+  font-family: var(--f-body), var(--f-in), sans-serif;
+  font-size: 16px;
+  color: var(--mute);
+}
+
+.join .off {
+  align-self: flex-start;
+  font-family: var(--f-mono), monospace;
+  font-size: 12px;
+  letter-spacing: 0.06em;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: var(--accent);
+  color: var(--on-accent);
   margin-bottom: 6px;
+}
+
+.join .ask {
+  text-align: center;
+  font-size: 15px;
+  color: var(--accent);
+  text-underline-offset: 3px;
+}
+
+.join .risk-note {
+  font-size: 12px;
+  line-height: 1.6;
+  border-top: 1px solid var(--line);
+  padding-top: 14px;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
 }
 
 @media (max-width: 900px) {
@@ -965,13 +1051,17 @@ h2 {
     grid-template-columns: minmax(0, 1fr);
   }
 
-  .plan ul,
+  .plan .feats,
   .join {
     padding: 28px;
   }
 
+  .plan .feats {
+    border-inline-end: 0;
+  }
+
   .join {
-    border-inline-start: 0;
+    position: static;
     border-top: 1px solid var(--line);
   }
 }

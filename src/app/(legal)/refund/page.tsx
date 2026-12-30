@@ -38,7 +38,8 @@ export default function Refund() {
       <h2>How to cancel or ask for a refund</h2>
       <p>
         Email or WhatsApp us using the contact details below. Include your name, the date you paid and your payment ID.
-        You can cancel at any time. If no refund applies, you keep your access until your paid period ends.
+        You can also cancel at any time in your Whop account. If no refund applies, you keep your access until your
+        paid period ends.
       </p>
 
       <h2>When the money arrives</h2>

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Fill } from "@/components/Fill";
-import { LEGAL } from "@/lib/site";
+import { LEGAL, MEMBERSHIP } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Terms",
@@ -37,19 +37,27 @@ export default function Terms() {
       <ul>
         <li>You must be at least 18 years old to buy a membership.</li>
         <li>
-          The membership covers learning sessions, live observation where legally permitted, trade review and a 1-on-1
-          monthly evaluation.
+          The Daytrading membership covers daily market analysis, trade setups that show how our method is applied, a
+          risk management framework, stop-loss protocols, a trade journal, performance analytics and community
+          discussion. Setups are worked examples for learning, not instructions to trade.
         </li>
-        <li>We confirm the fee, the membership period and what is included in writing before you pay.</li>
-        <li>Your membership starts once we receive your payment and confirm your access.</li>
-        <li>The membership does not renew automatically. We will not charge you again without your agreement.</li>
-        <li>We may reschedule a session. If we do, we will tell you and offer another time.</li>
+        <li>
+          The price is shown on this website and at checkout. The checkout price is the one you pay. A discounted price
+          may apply for a limited time.
+        </li>
+        <li>Your membership starts once your payment is complete and your access is confirmed.</li>
+        <li>
+          The membership is a subscription. You are charged every {MEMBERSHIP.billingDays} days until you cancel. You can
+          cancel at any time, and you keep access until the end of the period you have paid for.
+        </li>
+        <li>We may change what is included or the price. A price change applies only from your next billing date, after we tell you.</li>
       </ul>
 
       <h2>Payment and refunds</h2>
       <p>
-        Online payments are handled by a payment provider on its own page, and its terms also apply. Our{" "}
-        <Link href="/refund">refund and cancellation policy</Link> explains when you can get your money back.
+        Payments are taken by Whop on its own checkout page, and Whop&rsquo;s terms also apply. You can cancel your
+        subscription in your Whop account or by contacting us. Our <Link href="/refund">refund and cancellation policy</Link>{" "}
+        explains when you can get your money back.
       </p>
 
       <h2>Fair use</h2>

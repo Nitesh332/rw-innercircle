@@ -27,11 +27,21 @@ export const YOUTUBE_URL = "https://www.youtube.com/@rw_innercircle";
 export const EMAIL = "ritikw599@gmail.com";
 
 /**
- * Hosted payment page for the membership (Razorpay Payment Page, Stripe Payment Link, …).
- * The "Pay online" button stays hidden until a valid https address is set.
+ * The Daytrading membership, sold on Whop as a subscription billed every 30 days.
+ * Keep these in step with the Whop product page when the price changes.
  */
-const paymentUrl = process.env.NEXT_PUBLIC_MEMBERSHIP_PAYMENT_URL?.trim();
-export const MEMBERSHIP_PAYMENT_URL = paymentUrl?.startsWith("https://") ? paymentUrl : undefined;
+export const MEMBERSHIP = {
+  /** Checkout page. NEXT_PUBLIC_MEMBERSHIP_PAYMENT_URL (https only) overrides it. */
+  joinUrl: (() => {
+    const env = process.env.NEXT_PUBLIC_MEMBERSHIP_PAYMENT_URL?.trim();
+    return env?.startsWith("https://") ? env : "https://whop.com/rwinnercircle/daytrading-under-money-management/";
+  })(),
+  currency: "USD",
+  price: 250,
+  /** The struck-out "was" price. Set to 0 when the promotion ends, to hide it. */
+  listPrice: 312.5,
+  billingDays: 30,
+};
 
 /** Google Analytics 4 measurement ID (G-XXXXXXX). Analytics stays off until it is set. */
 export const GA_ID = process.env.NEXT_PUBLIC_GA_ID;
