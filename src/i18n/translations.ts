@@ -4,6 +4,9 @@ export type Dict = Record<string, string>;
 
 export const T: Record<string, Dict> = {
   "en": {
+    "ft_terms": "Terms",
+    "ft_privacy": "Privacy",
+    "ft_refund": "Refunds",
     "mem_open": "Membership now open",
     "nav_mem": "Membership",
     "mem_h2": "One membership. The whole process.",
@@ -109,6 +112,9 @@ export const T: Record<string, Dict> = {
     "card_hint": "Tilt the card with your cursor. Flip it to trade a 3D candlestick simulator."
   },
   "hi": {
+    "ft_terms": "नियम व शर्तें",
+    "ft_privacy": "गोपनीयता",
+    "ft_refund": "रिफ़ंड",
     "mem_open": "सदस्यता अब खुली है",
     "nav_mem": "सदस्यता",
     "mem_h2": "एक सदस्यता। पूरी प्रक्रिया।",
@@ -214,6 +220,9 @@ export const T: Record<string, Dict> = {
     "card_hint": "कार्ड झुकाने के लिए कर्सर घुमाएँ। पलटकर 3D कैंडलस्टिक सिमुलेटर में Buy/Sell खेलें।"
   },
   "mr": {
+    "ft_terms": "अटी व शर्ती",
+    "ft_privacy": "गोपनीयता",
+    "ft_refund": "परतावा धोरण",
     "mem_open": "सदस्यत्व आता खुले आहे",
     "nav_mem": "सदस्यत्व",
     "mem_h2": "एक सदस्यत्व. संपूर्ण प्रक्रिया.",
@@ -319,6 +328,9 @@ export const T: Record<string, Dict> = {
     "card_hint": "कार्ड तिरपे करण्यासाठी कर्सर फिरवा. उलटवून 3D कॅन्डलस्टिक सिम्युलेटरमध्ये Buy/Sell खेळा."
   },
   "bn": {
+    "ft_terms": "শর্তাবলী",
+    "ft_privacy": "গোপনীয়তা",
+    "ft_refund": "রিফান্ড",
     "mem_open": "সদস্যপদ এখন উন্মুক্ত",
     "nav_mem": "সদস্যপদ",
     "mem_h2": "একটি সদস্যপদ। সম্পূর্ণ প্রক্রিয়া।",
@@ -424,6 +436,9 @@ export const T: Record<string, Dict> = {
     "card_hint": "কার্ড হেলাতে কার্সর ঘোরান। উল্টে 3D ক্যান্ডেলস্টিক সিমুলেটরে Buy/Sell খেলুন।"
   },
   "ta": {
+    "ft_terms": "விதிமுறைகள்",
+    "ft_privacy": "தனியுரிமை",
+    "ft_refund": "பணத்தைத் திரும்பப் பெறுதல்",
     "mem_open": "உறுப்பினர் சேர்க்கை தொடங்கியது",
     "nav_mem": "உறுப்பினர்",
     "mem_h2": "ஒரே உறுப்பினர் திட்டம். முழு செயல்முறை.",
@@ -529,6 +544,9 @@ export const T: Record<string, Dict> = {
     "card_hint": "அட்டையைச் சாய்க்க கர்சரை நகர்த்துங்கள். திருப்பி 3D கேண்டில்ஸ்டிக் சிமுலேட்டரில் Buy/Sell விளையாடுங்கள்."
   },
   "te": {
+    "ft_terms": "నిబంధనలు",
+    "ft_privacy": "గోప్యత",
+    "ft_refund": "రీఫండ్‌లు",
     "mem_open": "సభ్యత్వం ఇప్పుడు అందుబాటులో ఉంది",
     "nav_mem": "సభ్యత్వం",
     "mem_h2": "ఒకే సభ్యత్వం. పూర్తి ప్రక్రియ.",
@@ -634,6 +652,9 @@ export const T: Record<string, Dict> = {
     "card_hint": "కార్డ్‌ను వంచడానికి కర్సర్‌ను కదిలించండి. తిప్పి 3D క్యాండిల్‌స్టిక్ సిమ్యులేటర్‌లో Buy/Sell ఆడండి."
   },
   "gu": {
+    "ft_terms": "નિયમો અને શરતો",
+    "ft_privacy": "ગોપનીયતા",
+    "ft_refund": "રિફંડ",
     "mem_open": "સભ્યપદ હવે ખુલ્લું છે",
     "nav_mem": "સભ્યપદ",
     "mem_h2": "એક સભ્યપદ. સંપૂર્ણ પ્રક્રિયા.",
@@ -739,6 +760,9 @@ export const T: Record<string, Dict> = {
     "card_hint": "કાર્ડ નમાવવા માટે કર્સર ફેરવો. ફેરવીને 3D કેન્ડલસ્ટિક સિમ્યુલેટરમાં Buy/Sell રમો."
   },
   "es": {
+    "ft_terms": "Términos",
+    "ft_privacy": "Privacidad",
+    "ft_refund": "Reembolsos",
     "mem_open": "Membresía ya disponible",
     "nav_mem": "Membresía",
     "mem_h2": "Una membresía. Todo el proceso.",
@@ -844,6 +868,9 @@ export const T: Record<string, Dict> = {
     "card_hint": "Mueve el cursor para inclinar la tarjeta. Gírala y opera en un simulador 3D de velas."
   },
   "fr": {
+    "ft_terms": "Conditions",
+    "ft_privacy": "Confidentialité",
+    "ft_refund": "Remboursements",
     "mem_open": "Les adhésions sont ouvertes",
     "nav_mem": "Adhésion",
     "mem_h2": "Une adhésion. Tout le processus.",
@@ -949,6 +976,9 @@ export const T: Record<string, Dict> = {
     "card_hint": "Survolez la carte pour l'incliner. Retournez-la pour jouer Buy/Sell sur un simulateur de bougies 3D."
   },
   "pt": {
+    "ft_terms": "Termos",
+    "ft_privacy": "Privacidade",
+    "ft_refund": "Reembolsos",
     "mem_open": "Assinaturas abertas",
     "nav_mem": "Assinatura",
     "mem_h2": "Uma assinatura. Todo o processo.",
@@ -1054,6 +1084,9 @@ export const T: Record<string, Dict> = {
     "card_hint": "Passe o cursor para inclinar o cartão. Vire-o e jogue Buy/Sell em um simulador 3D de candles."
   },
   "ar": {
+    "ft_terms": "الشروط",
+    "ft_privacy": "الخصوصية",
+    "ft_refund": "استرداد الأموال",
     "mem_open": "باب العضوية مفتوح الآن",
     "nav_mem": "العضوية",
     "mem_h2": "عضوية واحدة. العملية كاملة.",
@@ -1159,6 +1192,9 @@ export const T: Record<string, Dict> = {
     "card_hint": "حرّك المؤشر لإمالة البطاقة. اقلبها والعب شراء/بيع على محاكي شموع ثلاثي الأبعاد."
   },
   "zh": {
+    "ft_terms": "条款",
+    "ft_privacy": "隐私",
+    "ft_refund": "退款",
     "mem_open": "会员现已开放",
     "nav_mem": "会员",
     "mem_h2": "一种会员，完整流程。",

@@ -37,3 +37,19 @@ export const MEMBERSHIP_PAYMENT_URL = paymentUrl?.startsWith("https://") ? payme
 export const GA_ID = process.env.NEXT_PUBLIC_GA_ID;
 /** The content value of Google Search Console's HTML-tag verification. */
 export const GOOGLE_VERIFICATION = process.env.GOOGLE_SITE_VERIFICATION;
+
+/**
+ * Details the terms, privacy and refund pages need. While any is empty, those pages
+ * show a highlighted blank and a draft notice, and stay out of search results.
+ */
+export const LEGAL = {
+  businessName: "",
+  address: "",
+  courtCity: "",
+};
+export const LEGAL_READY = Object.values(LEGAL).every(Boolean);
+export const LEGAL_UPDATED = "28 December 2026";
+
+/** Refund rules, in days: how long a member can ask, and how long we take to send the money. */
+export const REFUND_WINDOW_DAYS = 7;
+export const REFUND_PROCESSING_DAYS = 7;

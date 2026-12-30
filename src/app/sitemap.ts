@@ -1,5 +1,5 @@
 import type { MetadataRoute } from "next";
-import { SITE_URL } from "@/lib/site";
+import { LEGAL_READY, SITE_URL } from "@/lib/site";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
@@ -9,5 +9,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 1,
       images: [`${SITE_URL}/opengraph-image`],
     },
+    ...(LEGAL_READY ? ["terms", "privacy", "refund"].map((path) => ({ url: `${SITE_URL}/${path}` })) : []),
   ];
 }

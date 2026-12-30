@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useEffect, useState } from "react";
 import BusinessCard from "./BusinessCard";
 import HeroChart from "./HeroChart";
@@ -385,6 +386,11 @@ export default function Site({ videos }: { videos: Video[] }) {
         <div className="wrap">
           <div className="tg">{t("tag1")}</div>
           <p className="risk">{t("risk")}</p>
+          <nav className="legal-links" aria-label="Legal">
+            <Link href="/terms">{t("ft_terms")}</Link>
+            <Link href="/privacy">{t("ft_privacy")}</Link>
+            <Link href="/refund">{t("ft_refund")}</Link>
+          </nav>
           <p>{t("rights")}</p>
         </div>
       </footer>

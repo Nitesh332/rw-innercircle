@@ -25,6 +25,8 @@ npm start
 - `src/components/LanguageSwitcher.tsx` — language dropdown
 - `src/app/globals.css` — theme and responsive styles
 
+- `src/app/(legal)/` — terms, privacy and refund pages; business details and refund days are in `src/lib/site.ts`
+
 ## SEO and analytics
 
 Built in: page title and description, canonical URL, Open Graph / X preview image

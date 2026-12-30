@@ -1511,6 +1511,63 @@ h2 {
   max-width: 860px;
 }
 
+.legal-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+}
+
+/* ---------- terms, privacy and refund pages ---------- */
+.legal {
+  max-width: 760px;
+  padding-block: 56px 88px;
+}
+
+.legal h1 {
+  font-size: clamp(2.2rem, 5vw, 3.2rem);
+  margin-bottom: 24px;
+}
+
+.legal h2 {
+  font-size: 24px;
+  line-height: 1.3;
+  margin: 40px 0 12px;
+}
+
+.legal p + p,
+.legal ul + p {
+  margin-top: 14px;
+}
+
+.legal ul {
+  margin: 0;
+  padding-inline-start: 22px;
+}
+
+.legal li + li {
+  margin-top: 8px;
+}
+
+.legal mark {
+  background: var(--accent);
+  color: var(--on-accent);
+  padding: 0 4px;
+  border-radius: 3px;
+}
+
+.legal .draft {
+  border: 1px solid var(--accent);
+  border-radius: 8px;
+  padding: 12px 16px;
+  margin-bottom: 32px;
+}
+
+.legal .updated {
+  color: var(--mute);
+  font-size: 14px;
+  margin-top: 32px;
+}
+
 /* Non-Latin scripts: no tracking (breaks Arabic joining), roomier leading. */
 html[data-nl] body {
   line-height: 1.85;
